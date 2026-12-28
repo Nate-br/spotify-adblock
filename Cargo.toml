@@ -1,10 +1,11 @@
+# Personal fork of abba23/spotify-adblock (GPL-3.0). Modified 2026-12-28.
 [package]
-name = "spotify-adblock"
-version = "1.2.0"
-authors = ["abba23"]
-description = "Adblocker for Spotify"
+name = "nate-spotify-adblock"
+version = "1.3.0"
+authors = ["Nate-br"]
+description = "Adblocker for Spotify on Linux: LD_PRELOAD shim that drops ad and tracking requests"
 license = "GPL-3"
-repository = "https://github.com/abba23/spotify-adblock"
+repository = "https://github.com/Nate-br/nate-spotify-adblock"
 readme = "README.md"
 edition = "2024"
 
