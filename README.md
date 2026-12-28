@@ -1,4 +1,4 @@
-# nate-spotify-adblock
+# spotify-adblock
 
 Spotify desktop (Linux) without ads. An `LD_PRELOAD` shim that wraps
 `cef_urlrequest_create` and returns null for requests whose URL matches a
@@ -35,8 +35,8 @@ Needs Rust/Cargo, make, and a distro Spotify deb (the snap package will not
 work; flatpak needs the override route in the upstream README).
 
 ```bash
-git clone git@github.com:Nate-br/nate-spotify-adblock.git
-cd nate-spotify-adblock
+git clone git@github.com:Nate-br/spotify-adblock.git
+cd spotify-adblock
 make install-user
 ```
 
@@ -106,7 +106,7 @@ blocking them was not tested against playback.
 
 ## Changes from upstream
 
-- Package renamed `nate-spotify-adblock`; the built artifact stays
+- Fork published as `Nate-br/spotify-adblock`; the built artifact stays
   `libspotifyadblock.so` (`[lib] name` unchanged) so install paths match.
 - New `install-user` / `uninstall-user` make targets: root-free install plus a
   user-level `spotify.desktop` that shadows the distro one.
